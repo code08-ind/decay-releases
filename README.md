@@ -9,4 +9,4 @@ Downloads for [Decay](https://decay.aryangarg.com): it quietly archives the brow
 
 Installed copies update themselves from this page. Found a bug or have feedback? [Open an issue](https://github.com/code08-ind/decay-releases/issues).
 
-Source code: [code08-ind/decay](https://github.com/code08-ind/decay) · Docs: [decay.aryangarg.com/docs](https://decay.aryangarg.com/docs)
+Docs: [decay.aryangarg.com/docs](https://decay.aryangarg.com/docs)
